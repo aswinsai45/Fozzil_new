@@ -1,0 +1,68 @@
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  width: 946px;
+  height: 585px;
+  background-color: #0f0f0f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.logo-container {
+  width: 656px;
+  height: 160px;
+  margin-bottom: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.buttons-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+}
+
+/* Main page buttons */
+.app-container .login-button,
+.app-container .signup-button {
+  width: 239px;
+  height: 50px;
+  padding: 0;
+  border: none;
+  border-radius: 30px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: linear-gradient(90deg, #002cff 0%, #237ef5 50%, #bf00ff 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.app-container .login-button:hover,
+.app-container .signup-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(191, 0, 255, 0.5);
+}

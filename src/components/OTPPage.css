@@ -1,0 +1,239 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000000;
+  overflow-x: hidden;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+.otp-container {
+  width: 100%;
+  max-width: 1200px;
+  background-color: #000000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 40px 20px 20px;
+  margin: 0 auto;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.logo-container {
+  width: 100%;
+  max-width: 400px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.logo {
+  max-width: 70%;
+  max-height: 70%;
+  object-fit: contain;
+}
+
+.otp-form {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 40px;
+  background-color: #000000;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.otp-heading {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 20px;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+}
+
+.phone-display {
+  color: #ffffff;
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: "Inter", sans-serif;
+  line-height: 1.5;
+}
+
+.phone-number {
+  display: block;
+  font-weight: 600;
+  font-size: 18px;
+  color: #237ef5;
+  margin-top: 8px;
+  letter-spacing: 1px;
+}
+
+.otp-input-container {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.otp-input {
+  flex: 1;
+  height: 50px;
+  padding: 0 20px;
+  border: white 1px solid;
+  border-radius: 25px;
+  background-color: transparent;
+  color: white;
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  text-align: center;
+  letter-spacing: 2px;
+  font-weight: 500;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+  max-width: 200px;
+}
+
+.otp-input::placeholder {
+  color: #999;
+  letter-spacing: normal;
+}
+
+.otp-input:focus {
+  outline: none;
+  border-color: #237ef5;
+  box-shadow: 0 0 10px rgba(35, 126, 245, 0.3);
+}
+
+.resend-button {
+  height: 50px;
+  padding: 0 20px;
+  border: 1px solid #237ef5;
+  border-radius: 25px;
+  background-color: transparent;
+  color: #237ef5;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.resend-button:hover {
+  background-color: #237ef5;
+  color: white;
+  transform: scale(1.02);
+}
+
+.verify-button {
+  width: 100%;
+  max-width: 300px;
+  height: 50px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(to right, #14ffffb4 3%, #2872e2 46%, #2600ff 95%);
+  color: white;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+  margin: 0 auto;
+  display: block;
+}
+
+.verify-button:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgba(191, 0, 255, 0.5);
+}
+
+/* Mobile Breakpoint (480px) */
+@media (max-width: 480px) {
+  .otp-container {
+    padding: 20px 15px;
+  }
+
+  .logo-container {
+    height: 80px;
+    margin-bottom: 20px;
+  }
+
+  .logo {
+    width: 150px;
+  }
+
+  .otp-form {
+    padding: 30px 20px;
+    max-width: 100%;
+  }
+
+  .otp-heading {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .phone-display {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+
+  .phone-number {
+    font-size: 16px;
+    margin-top: 5px;
+  }
+
+  .otp-input-container {
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+  }
+
+  .otp-input {
+    max-width: 100%;
+    height: 45px;
+    font-size: 14px;
+  }
+
+  .resend-button {
+    width: 100%;
+    height: 45px;
+    font-size: 14px;
+  }
+
+  .verify-button {
+    height: 45px;
+    font-size: 14px;
+    max-width: 100%;
+  }
+}
+
+/* Small Mobile Breakpoint (320px) */
+@media (max-width: 320px) {
+  .otp-container {
+    padding: 15px 10px;
+  }
+
+  .otp-form {
+    padding: 25px 15px;
+  }
+
+  .otp-heading {
+    font-size: 22px;
+  }
+}
