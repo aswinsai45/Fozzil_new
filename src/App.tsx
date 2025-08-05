@@ -1,11 +1,10 @@
 import React from "react";
-import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import "./App.css";
 import OTPPage from "./components/OTPPage";
 import Chatbot from "./components/Chatbot";
 import Login from "./components/Login";
 import Signup from "./components/Signup";
-import { R } from "@clerk/clerk-react/dist/useAuth-DN6TRwS8";
 
 function App() {
   return (

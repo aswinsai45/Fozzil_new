@@ -5,7 +5,6 @@ import "./Chatbot.css";
 import { FaPlus } from "react-icons/fa";
 import { BsThreeDotsVertical } from "react-icons/bs";
 import axios from "axios";
-import { useUser } from "@clerk/clerk-react";
 
 type Mode = "creative" | "balanced" | "strict";
 type View = "main" | "history";
@@ -246,7 +245,6 @@ function formatTimestamp(ts: string) {
 }
 
 const Chatbot: React.FC = () => {
-  const { user } = useUser();
   const navigate = useNavigate();
   const [messages, setMessages] = useState<Message[]>([]);
   const [input, setInput] = useState("");
@@ -1680,7 +1678,9 @@ const Chatbot: React.FC = () => {
           viewBox="0 0 12 8"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
-          className={`dropdown-arrow ${showVersionDropdown ? "rotate-180" : ""}`}
+          className={`dropdown-arrow ${
+            showVersionDropdown ? "rotate-180" : ""
+          }`}
           style={{ marginLeft: "6px", transition: "transform 0.2s ease" }}
         >
           <path
@@ -1717,7 +1717,9 @@ const Chatbot: React.FC = () => {
               }}
             >
               <div className="version-title">FI 2.O</div>
-              <div className="version-description">(For Advanced Reasoning & Execution)</div>
+              <div className="version-description">
+                (For Advanced Reasoning & Execution)
+              </div>
             </div>
             <div
               className={`version-option ${
@@ -1730,11 +1732,14 @@ const Chatbot: React.FC = () => {
             >
               <div className="version-title">FI 2.4</div>
               <div className="version-description">(Greatest Of All Time)</div>
-              <button 
+              <button
                 className="upgrade-button"
                 onClick={(e) => {
                   e.stopPropagation();
-                  window.open("https://www.fozzil.in/products/pricing", "_blank");
+                  window.open(
+                    "https://www.fozzil.in/products/pricing",
+                    "_blank"
+                  );
                 }}
               >
                 Upgrade
@@ -1953,7 +1958,7 @@ const Chatbot: React.FC = () => {
                     style={{ display: "flex", alignItems: "center", gap: 24 }}
                   >
                     <img
-                      src={user?.imageUrl}
+                      src="/profileicon.png"
                       alt="Profile"
                       style={{
                         width: 64,
@@ -1967,14 +1972,12 @@ const Chatbot: React.FC = () => {
                       <div
                         style={{ fontWeight: 600, fontSize: 20, color: "#fff" }}
                       >
-                        {user?.fullName || user?.username || "User"}
+                        User
                       </div>
                       <div
                         style={{ fontSize: 15, color: "#aaa", marginTop: 4 }}
                       >
-                        {user?.primaryEmailAddress?.emailAddress ||
-                          user?.emailAddresses?.[0]?.emailAddress ||
-                          ""}
+                        user@example.com
                       </div>
                     </div>
                   </div>
