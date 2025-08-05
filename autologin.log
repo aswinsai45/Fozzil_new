@@ -1,0 +1,18 @@
+2025-08-04 17:46:32,379 - INFO - Starting auto-login script
+2025-08-04 17:46:35,029 - INFO - Using existing ChromeDriver from c:\Users\student\Downloads\driver\chromedriver.exe
+2025-08-04 17:46:36,296 - INFO - Starting periodic login (every 12 hours)
+2025-08-04 17:46:36,408 - INFO - Navigated to login page
+2025-08-04 17:46:36,969 - INFO - Username entered
+2025-08-04 17:46:37,004 - INFO - Password entered
+2025-08-04 17:46:37,009 - INFO - Login form submitted
+2025-08-04 17:46:42,033 - INFO - Login successful
+2025-08-04 17:46:42,033 - INFO - Login successful, will login again after 12 hours
+2025-08-05 05:46:42,143 - INFO - Logout URL accessed
+2025-08-05 05:46:42,143 - INFO - Holding after logout for 15 seconds...
+2025-08-05 05:46:57,144 - INFO - Starting periodic login (every 12 hours)
+2025-08-05 05:46:57,243 - INFO - Navigated to login page
+2025-08-05 05:46:57,791 - INFO - Username entered
+2025-08-05 05:46:57,838 - INFO - Password entered
+2025-08-05 05:46:57,842 - INFO - Login form submitted
+2025-08-05 05:47:02,877 - INFO - Login successful
+2025-08-05 05:47:02,877 - INFO - Login successful, will login again after 12 hours
